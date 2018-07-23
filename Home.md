@@ -6,5 +6,8 @@ Welcome to the Curation-UI wiki!
 * Integration between both using the webpack-dev-middleware to intercept calls
 
 
-** Mongodb setup
+**Mongodb setup**
 Edit mongod.conf to activate listening from any port
+
+**Deployment on linux**
+Update the .eslintrc var to unix
